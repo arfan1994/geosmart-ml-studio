@@ -1,0 +1,1 @@
+Geo-SMART ML Studio GWR release: replace all repository files with contents of this folder. Confirm sidebar engine 2026-11-14-gwr-v4. GWR is an adaptive bi-square local linear regression, not RFgwr. No new dependencies required.
