@@ -140,7 +140,7 @@ GeoSMART_ML_Studio/
 
 **Dr. Arfan Arshad**
 
-- [arshad@oktstate.edu](mailto:arshad@oktstate.edu)
+- [aarshad@okstate.edu](mailto:aarshad@okstate.edu)
 - [aarshad@igis.nust.edu.pk](mailto:aarshad@igis.nust.edu.pk)
 - [arfanarshad52@gmail.com](mailto:arfanarshad52@gmail.com)
 
