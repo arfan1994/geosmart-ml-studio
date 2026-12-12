@@ -10,7 +10,7 @@ import plotly.graph_objects as go
 from core.engine import (from_csv, read_raster_zip, validate_bundle,
     train_and_predict, rasterize_table, tune_hyperparameters, make_model)
 
-st.set_page_config(page_title='Geo-SMART',page_icon='🌍',layout='wide',initial_sidebar_state='expanded')
+st.set_page_config(page_title='Geo-SMART ML+',page_icon='🌍',layout='wide',initial_sidebar_state='expanded')
 st.markdown("""<style>
 .stApp{background:#f5f8fc} [data-testid="stSidebar"]{background:#edf3fa;border-right:1px solid #dce7f3}
 .block-container{padding-top:1.6rem;max-width:1450px}
@@ -31,7 +31,7 @@ if 'job_key' not in st.session_state: st.session_state.job_key=None
 if 'tuning' not in st.session_state: st.session_state.tuning=None
 
 with st.sidebar:
-    st.markdown('### Geo-SMART')
+    st.markdown('### Geo-SMART ML+')
     st.caption('Water assessment · ML downscaling')
     page=st.radio('Navigation',['Data Manager','Model Training','Map Analyzer','Statistical Analyzer','Download','About Tool'],label_visibility='collapsed')
     st.divider()
@@ -42,7 +42,7 @@ with st.sidebar:
     if st.session_state.result: st.info('Latest trained results available')
 
 logo_html = ('<img class="hero-logo" src="data:image/png;base64,'+base64.b64encode(logo.read_bytes()).decode('ascii')+'" alt="Geo-SMART logo">') if logo.exists() else ''
-st.markdown('<div class="hero">'+logo_html+'<div><h1>Geo-SMART</h1><p>Global Earth Observation and AI-enabled Scalable Mapping and Decision-Relevant Water Assessment Tool</p></div></div>',unsafe_allow_html=True)
+st.markdown('<div class="hero">'+logo_html+'<div><h1>Geo-SMART ML+</h1><p>Advanced AI/ML Extension for Spatial Downscaling and Water Resources Assessment</p></div></div>',unsafe_allow_html=True)
 
 def ready():
     if st.session_state.bundle is None:
@@ -466,13 +466,15 @@ elif page=='Download':
 
 
 elif page=='About Tool':
-    st.subheader('About Geo-SMART')
+    st.subheader('About Geo-SMART ML+')
     if logo.exists(): st.image(str(logo),width=360)
     st.markdown('''**Geo-SMART — Global Earth Observation and AI-enabled Scalable Mapping and Decision-Relevant Water Assessment Tool** — is an interactive Google Earth Engine platform for assessing terrestrial water storage and groundwater storage changes using GRACE/GRACE-FO satellite observations, environmental predictors, and machine-learning-based geospatial downscaling.
 
 The platform supports mapping, model evaluation, interpretation, time-series analysis, and raster downloads. Its analysis capabilities include Random Forest, Gradient Tree Boosting, CART, and Support Vector Machine approaches.
 
-The Geo-SMART ML web application extends this workflow with additional machine-learning algorithms, spatial downscaling, and model evaluation.
+**Geo-SMART ML+** is the Python-based extension of the original Geo-SMART framework. It expands the available modeling capabilities through 12 machine-learning and spatial modeling algorithms, hyperparameter optimization, spatial-block and random validation, optional residual correction, and georeferenced fine-resolution raster exports. Users can import datasets prepared using the original Geo-SMART application and conduct flexible, customized downscaling experiments.
+
+[Original Geo-SMART platform](https://ral.ucar.edu/products/geo-smart) | [Geo-SMART ML+ source code and documentation](https://github.com/arfan1994/geosmart-ml-studio)
 
 ### Team
 
