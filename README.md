@@ -1,18 +1,20 @@
 <p align="center"><img src="GeoSMART_ML_Studio/assets/geosmart_logo.png" width="320" alt="Geo-SMART logo"></p>
 
-# Geo-SMART ML Studio
+# Geo-SMART ML+
 
 **Global Earth Observation and AI-enabled Scalable Mapping and Decision-Relevant Water Assessment Tool**
 
-*An interactive Python-based extension for machine-learning-driven spatial downscaling of GRACE and GRACE-FO water storage data.*
+**Advanced AI/ML Extension for Spatial Downscaling and Water Resources Assessment**
+
+*Extending the original Google Earth Engine–based Geo-SMART framework with a broader suite of AI/ML algorithms, spatial modeling, hyperparameter optimization, and flexible downscaling capabilities.*
 
 [![Launch application](https://img.shields.io/badge/Launch-Web%20Application-28518C)](https://geosmart-extension.streamlit.app/) [![Geo-SMART](https://img.shields.io/badge/Geo--SMART-NSF%20NCAR-28518C)](https://ral.ucar.edu/products/geo-smart)
 
 ## Overview
 
-GRACE and GRACE-FO provide valuable observations of terrestrial water storage changes, but their coarse spatial resolution limits local-scale applications. Geo-SMART ML Studio complements the Google Earth Engine Geo-SMART platform by enabling researchers to import prepared coarse- and fine-resolution Earth observation datasets, train and compare machine-learning models, evaluate performance, and generate georeferenced downscaled water storage estimates through an interactive web interface.
+GRACE and GRACE-FO provide valuable observations of terrestrial water storage changes, but their coarse spatial resolution limits local-scale applications. Geo-SMART ML+ complements the Google Earth Engine Geo-SMART platform by enabling researchers to import prepared coarse- and fine-resolution Earth observation datasets, train and compare machine-learning models, evaluate performance, and generate georeferenced downscaled water storage estimates through an interactive web interface.
 
-**[Launch Geo-SMART ML Studio](https://geosmart-extension.streamlit.app/)** | **[Original Geo-SMART product page](https://ral.ucar.edu/products/geo-smart)**
+**[Launch Geo-SMART ML+](https://geosmart-extension.streamlit.app/)** | **[Original Geo-SMART product page](https://ral.ucar.edu/products/geo-smart)**
 
 ## Scientific workflow
 
