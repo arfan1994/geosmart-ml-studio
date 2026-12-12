@@ -132,9 +132,17 @@ GeoSMART_ML_Studio/
 
 ## Geo-SMART development team
 
-- **Arfan Arshad** — National University of Sciences and Technology (NUST), Pakistan; Geo-SMART research and development.
+- **Arfan Arshad** — Oklahoma State University, USA; NSF National Center for Atmospheric Research, USA; National University of Sciences and Technology (NUST), Pakistan.
 - **Cenlin He** — NSF National Center for Atmospheric Research, USA.
 - **Ali Mirchi** — Oklahoma State University, USA.
+
+## Contact Person
+
+**Dr. Arfan Arshad**
+
+- [arshad@oktstate.edu](mailto:arshad@oktstate.edu)
+- [aarshad@igis.nust.edu.pk](mailto:aarshad@igis.nust.edu.pk)
+- [arfanarshad52@gmail.com](mailto:arfanarshad52@gmail.com)
 
 ## Citation and support
 
