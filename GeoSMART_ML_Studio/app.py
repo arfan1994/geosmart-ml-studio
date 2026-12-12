@@ -478,9 +478,17 @@ The platform supports mapping, model evaluation, interpretation, time-series ana
 
 ### Team
 
-- **Arfan Arshad** — Oklahoma State University, USA
+- **Arfan Arshad** — Oklahoma State University, USA; NSF National Center for Atmospheric Research, USA; National University of Sciences and Technology (NUST), Pakistan
 - **Cenlin He** — NSF National Center for Atmospheric Research, USA
 - **Ali Mirchi** — Oklahoma State University, USA
+
+### Contact Person
+
+**Dr. Arfan Arshad**
+
+- [arshad@oktstate.edu](mailto:arshad@oktstate.edu)
+- [aarshad@igis.nust.edu.pk](mailto:aarshad@igis.nust.edu.pk)
+- [arfanarshad52@gmail.com](mailto:arfanarshad52@gmail.com)
 
 ### Selected References
 
